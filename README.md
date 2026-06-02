@@ -4,12 +4,8 @@ Orbital Horizons Labs public engineering repositories collect simulator tooling,
 launch-readiness templates, crew migration notes, navigation examples, and
 public documentation drafts.
 
-This directory is the local source for the public OSINT repositories. Publish
-only these child repositories, not the CTF challenge application.
-
-Most files are harmless engineering notes, archived configs, and mock service code.
-One repository contains a temporary QA credential that was accidentally committed
-with routine documentation.
+Most files are harmless engineering notes, archived configs, and mock service
+code maintained for partner integration and public simulator support.
 
 Public GitHub landing:
 
